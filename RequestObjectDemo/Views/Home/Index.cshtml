@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container">
+   <form name="fr" action= "/Home/ShowData" method="post">
+       <div>
+         <label>Student Id </label>
+
+       </div>
+       <div>
+           <input type = "text" name="sid"/>
+       </div>
+        <div>
+            <label>Student name </label>
+
+        </div>
+        <div>
+            <input type="text" name="snm" />
+        </div>
+        <div>
+            <label>Student D.O.B </label>
+
+        </div>
+        <div>
+            <input type="date" name="sdob" />
+        </div>
+        <div>
+            <select name="sgen">
+    <option value="Male">Male</option>
+    <option value="Female">Female</option>
+    <option value="Other">Other</option>
+            </select>
+        </div>
+        <div>
+            <input type = "submit" value="send data "/>
+        </div>
+
+
+    </form>
+</div>
